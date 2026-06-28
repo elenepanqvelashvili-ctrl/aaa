@@ -1,0 +1,75 @@
+
+.kindle-menu{
+
+    width:330px;
+
+    background:white;
+
+    padding:25px;
+
+    font-family:Arial, sans-serif;
+
+}
+
+
+.kindle-menu h2{
+
+    font-size:22px;
+
+    margin:0 0 25px;
+
+    color:#111;
+
+}
+
+
+
+.kindle-menu ul{
+
+    list-style:none;
+
+    padding:0;
+
+    margin:0;
+
+}
+
+
+
+.kindle-menu li{
+
+    margin:22px 0;
+
+}
+
+
+
+.kindle-menu a{
+
+    text-decoration:none;
+
+    color:#333;
+
+    font-size:17px;
+
+}
+
+
+
+.kindle-menu a:hover{
+
+    color:#007185;
+
+}
+
+
+
+.line{
+
+    height:1px;
+
+    background:#ddd;
+
+    margin:25px -25px;
+
+}
